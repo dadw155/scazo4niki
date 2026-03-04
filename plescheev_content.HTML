@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+        .page-title {
+            color: #8B0000;
+            text-align: center;
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .biography {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .poem {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #8B0000;
+            background-color: #fff;
+            border-radius: 0 5px 5px 0;
+        }
+        .poem-title {
+            font-weight: bold;
+            color: #8B0000;
+            margin-bottom: 10px;
+        }
+        .poem-text {
+            font-style: italic;
+            line-height: 1.8;
+        }
+        .stanza {
+            margin-bottom: 15px;
+        }
+        h2 {
+            color: #8B0000;
+            border-bottom: 1px solid #8B0000;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">Алексей Николаевич Плещеев (1825-1893)</h1>
+
+    <img src="images/plescheev.jpg" alt="Алексей Николаевич Плещеев" class="author-image" onerror="this.style.display='none'">
+    <div class="image-caption">Алексей Николаевич Плещеев</div>
+    
+    <div class="biography">
+        <h2>Краткая биография Алексея Плещеева</h2>
+        <p>Алексей Николаевич Плещеев — русский писатель, поэт, переводчик, литературный и театральный критик, участник кружка петрашевцев.</p>
+        <p>Родился 22 ноября 1825 года в Костроме в обедневшей дворянской семье. Детство провел в Нижнем Новгороде, где получил домашнее образование.</p>
+        <p>В 1843 году поступил в Петербургский университет, но не окончил его. В этот период сблизился с кружком петрашевцев, разделял социалистические идеи.</p>
+        <p>В 1846 году выпустил первый сборник стихов, где преобладали гражданские и социальные мотивы. Стихотворение "Вперед!" стало гимном революционной молодежи.</p>
+        <p>В 1849 году был арестован по делу петрашевцев и приговорен к смертной казни, которая была заменена солдатской службой в Оренбургском крае.</p>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Вперед! без страха и сомненья...»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                Вперед! без страха и сомненья<br>
+                На подвиг доблестный, друзья!<br>
+                Зарю святого искупленья<br>
+                Уж в небесах завидел я!
+            </div>
+            <div class="stanza">
+                Смелей! дадим друг другу руки<br>
+                И вместе двинемся вперед.<br>
+                И пусть под знаменем науки<br>
+                Союз наш крепнет и растет.
+            </div>
+        </div>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Дети и птичка»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                "Птичка! Нам жалко тебя певучую!<br>
+                Не улетай от нас прочь...<br>
+                Весело, птичка, в клетке златой твоей<br>
+                Песенку петь и всю ночь.
+            </div>
+        </div>
+    </div>
+ 
+    <script>
+        window.onload = function() {
+            if (window.parent && window.parent.frames['right']) {
+                const rightFrame = window.parent.frames['right'];
+                rightFrame.document.body.innerHTML = `
+                    <div style="text-align: center; padding: 20px;">
+                        <img src="images/plescheev.jpg" alt="Алексей Плещеев" style="max-width: 100%; max-height: 400px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+                        <p style="margin-top: 10px; font-style: italic; color: #666;">Алексей Николаевич Плещеев</p>
+                    </div>
+                `;
+            }
+        };
+    </script>
+</body>
+</html>

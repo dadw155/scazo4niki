@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+        .page-title {
+            color: #8B0000;
+            text-align: center;
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .biography {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .poem {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #8B0000;
+            background-color: #fff;
+            border-radius: 0 5px 5px 0;
+        }
+        .poem-title {
+            font-weight: bold;
+            color: #8B0000;
+            margin-bottom: 10px;
+        }
+        .poem-text {
+            font-style: italic;
+            line-height: 1.8;
+        }
+        .stanza {
+            margin-bottom: 15px;
+        }
+        h2 {
+            color: #8B0000;
+            border-bottom: 1px solid #8B0000;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">Борис Леонидович Пастернак (1890-1960)</h1>
+
+    <img src="images/pasternak.jpg" alt="Борис Леонидович Пастернак" class="author-image" onerror="this.style.display='none'">
+    <div class="image-caption">Борис Леонидович Пастернак</div>
+    
+    <div class="biography">        
+        <h2>Краткая биография Бориса Пастернака</h2>
+        <p>Борис Леонидович Пастернак — русский поэт, писатель и переводчик, один из крупнейших поэтов XX века. Лауреат Нобелевской премии по литературе (1958).</p>
+        <p>Родился 29 января 1890 года в Москве в творческой еврейской семье. Отец — художник Леонид Пастернак, мать — пианистка Розалия Кауфман.</p>
+        <p>В 1909 году поступил на историко-филологический факультет Московского университета. В 1912 году изучал философию в Марбургском университете в Германии.</p>
+        <p>Первые стихи опубликовал в 1913 году. В 1914 году вышел первый сборник стихов «Близнец в тучах». В 1920-е годы создал поэмы «Высокая болезнь», «Девятьсот пятый год», «Лейтенант Шмидт».</p>
+        <p>Вершиной творчества Пастернака стал роман «Доктор Живаго», за который он получил Нобелевскую премию в 1958 году. Под давлением властей был вынужден отказаться от премии.</p>
+        <p>Умер Борис Пастернак 30 мая 1960 года в Переделкино от рака легких.</p>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Февраль. Достать чернил и плакать!»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                Февраль. Достать чернил и плакать!<br>
+                Писать о феврале навзрыд,<br>
+                Пока грохочущая слякоть<br>
+                Весною черною горит.
+            </div>
+            <div class="stanza">
+                Достать пролетку. За шесть гривен,<br>
+                Чрез благовест, чрез клик колес,<br>
+                Перенестись туда, где ливень<br>
+                Еще шумней чернил и слез.
+            </div>
+        </div>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Во всем мне хочется дойти...»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                Во всем мне хочется дойти<br>
+                До самой сути.<br>
+                В работе, в поисках пути,<br>
+                В сердечной смуте.
+            </div>
+            <div class="stanza">
+                До сущности протекших дней,<br>
+                До их причины,<br>
+                До оснований, до корней,<br>
+                До сердцевины.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            if (window.parent && window.parent.frames['right']) {
+                const rightFrame = window.parent.frames['right'];
+                rightFrame.document.body.innerHTML = `
+                    <div style="text-align: center; padding: 20px;">
+                        <img src="images/pasternak.jpg" alt="Борис Пастернак" style="max-width: 100%; max-height: 400px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+                        <p style="margin-top: 10px; font-style: italic; color: #666;">Борис Леонидович Пастернак</p>
+                    </div>
+                `;
+            }
+        };
+    </script>
+</body>
+</html>

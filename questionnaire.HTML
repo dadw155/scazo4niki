@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опрос читателей - Русские поэты</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #8B0000;
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+        }
+        
+        .questionnaire-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+            padding: 15px;
+            border-left: 4px solid #8B0000;
+            background-color: #f8f8f8;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #8B0000;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        
+        .checkbox-group,
+        .radio-group {
+            margin: 10px 0;
+        }
+        
+        .checkbox-group label,
+        .radio-group label {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-weight: normal;
+            color: #333;
+        }
+        
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+        
+        .submit-btn {
+            background-color: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .submit-btn:hover {
+            background-color: #A52A2A;
+        }
+        
+        .required {
+            color: #8B0000;
+        }
+        
+        .form-note {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-top: 20px;
+        }
+        
+        .navigation {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .navigation a {
+            color: #8B0000;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .navigation a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Опрос читателей</h1>
+    
+    <div class="questionnaire-container">
+        <p>Уважаемые читатели! Просим вас принять участие в опросе, который поможет нам улучшить наш сайт о русских поэтах.</p>
+        
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">ФИО <span class="required">*</span></label>
+                <input type="text" id="name" name="name" required placeholder="Введите ваше полное имя">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Возраст</label>
+                <input type="number" id="age" name="age" min="10" max="100" placeholder="Укажите ваш возраст">
+            </div>
+            
+            <div class="form-group">
+                <label>Ваш любимый поэт из представленных на сайте <span class="required">*</span></label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="favorite_poet" value="pushkin" required>
+                        Александр Пушкин
+                    </label>
+                    <label>
+                        <input type="radio" name="favorite_poet" value="pasternak">
+                        Борис Пастернак
+                    </label>
+                    <label>
+                        <input type="radio" name="favorite_poet" value="plescheev">
+                        Алексей Плещеев
+                    </label>
+                    <label>
+                        <input type="radio" name="favorite_poet" value="polonsky">
+                        Яков Полонский
+                    </label>
+                    <label>
+                        <input type="radio" name="favorite_poet" value="prishvin">
+                        Михаил Пришвин
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Какие жанры поэзии вам наиболее интересны? (можно выбрать несколько)</label>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" name="genres" value="lyric">
+                        Лирика
+                    </label>
+                    <label>
+                        <input type="checkbox" name="genres" value="epic">
+                        Эпическая поэзия
+                    </label>
+                    <label>
+                        <input type="checkbox" name="genres" value="love">
+                        Любовная лирика
+                    </label>
+                    <label>
+                        <input type="checkbox" name="genres" value="nature">
+                        Пейзажная лирика
+                    </label>
+                    <label>
+                        <input type="checkbox" name="genres" value="civil">
+                        Гражданская лирика
+                    </label>
+                    <label>
+                        <input type="checkbox" name="genres" value="philosophy">
+                        Философская лирика
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="visit_frequency">Как часто вы посещаете наш сайт?</label>
+                <select id="visit_frequency" name="visit_frequency">
+                    <option value="">Выберите вариант</option>
+                    <option value="daily">Ежедневно</option>
+                    <option value="weekly">Несколько раз в неделю</option>
+                    <option value="monthly">Несколько раз в месяц</option>
+                    <option value="rarely">Редко</option>
+                    <option value="first">Впервые</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Оцените удобство навигации по сайту <span class="required">*</span></label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="navigation" value="excellent" required>
+                        Отлично
+                    </label>
+                    <label>
+                        <input type="radio" name="navigation" value="good">
+                        Хорошо
+                    </label>
+                    <label>
+                        <input type="radio" name="navigation" value="satisfactory">
+                        Удовлетворительно
+                    </label>
+                    <label>
+                        <input type="radio" name="navigation" value="poor">
+                        Плохо
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Какие дополнительные материалы вы хотели бы видеть на сайте?</label>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" name="materials" value="biographies">
+                        Подробные биографии поэтов
+                    </label>
+                    <label>
+                        <input type="checkbox" name="materials" value="analysis">
+                        Анализ стихотворений
+                    </label>
+                    <label>
+                        <input type="checkbox" name="materials" value="audiobooks">
+                        Аудиоверсии стихотворений
+                    </label>
+                    <label>
+                        <input type="checkbox" name="materials" value="video">
+                        Видеолекции о поэзии
+                    </label>
+                    <label>
+                        <input type="checkbox" name="materials" value="tests">
+                        Тесты и викторины
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="suggestions">Ваши пожелания и предложения по улучшению сайта</label>
+                <textarea id="suggestions" name="suggestions" placeholder="Напишите здесь ваши предложения..."></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="newsletter" value="yes">
+                    Хочу получать уведомления о новых материалах на сайте
+                </label>
+            </div>
+            
+            <button type="submit" class="submit-btn">Отправить анкету</button>
+        </form>
+        
+        <div class="form-note">
+            <p>Спасибо за участие в опросе! Ваши ответы помогут сделать наш сайт лучше.</p>
+        </div>
+    </div>
+    
+    <div class="navigation">
+        <a href="index.html">← Вернуться на главную</a>
+        <a href="content.html">К Пушкину →</a>
+    </div>
+</body>
+</html>

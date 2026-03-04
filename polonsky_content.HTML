@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+        .page-title {
+            color: #8B0000;
+            text-align: center;
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .biography {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .poem {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #8B0000;
+            background-color: #fff;
+            border-radius: 0 5px 5px 0;
+        }
+        .poem-title {
+            font-weight: bold;
+            color: #8B0000;
+            margin-bottom: 10px;
+        }
+        .poem-text {
+            font-style: italic;
+            line-height: 1.8;
+        }
+        .stanza {
+            margin-bottom: 15px;
+        }
+        h2 {
+            color: #8B0000;
+            border-bottom: 1px solid #8B0000;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">Яков Петрович Полонский (1819-1898)</h1>
+
+    <img src="images\polonsky.jpg" alt="Яков Петрович Полонский" class="author-image" onerror="this.style.display='none'">
+    <div class="image-caption">Яков Петрович Полонский</div>
+    
+    <div class="biography">
+        <h2>Краткая биография Якова Полонского</h2>
+        <p>Яков Петрович Полонский — русский поэт и прозаик.</p>
+        <p>Родился 6 декабря 1819 года в Рязани в небогатой дворянской семье. Учился в Рязанской гимназии, затем на юридическом факультете Московского университета.</p>
+        <p>Первые стихи опубликовал в 1840 году. В 1844 году выпустил первый сборник «Гаммы», который получил положительные отзывы критиков.</p>
+        <p>С 1846 года жил в Одессе, затем в Тифлисе, где служил в канцелярии наместника Кавказа.</p>
+        <p>В 1851 году переехал в Петербург. С 1855 года служил цензором в Комитете иностранной цензуры.</p>
+        <p>В 1860-х годах сотрудничал с журналами «Современник», «Русское слово», «Отечественные записки».</p>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Затворница»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                В старом замке, в башне высокой,<br>
+                За решеткой окно виднелось;<br>
+                И в том замке, в башне далекой,<br>
+                Дева-краса под стражей билась.
+            </div>
+            <div class="stanza">
+                Никого к ней не допускали,<br>
+                С ней ни слова никто не молвил;<br>
+                Только ветер порой влетал к ней<br>
+                И о воле ей нашептывал.
+            </div>
+        </div>
+    </div>
+    
+    <div class="poem">
+        <div class="poem-title">«Последний вздох»</div>
+        <div class="poem-text">
+            <div class="stanza">
+                Когда я буду умирать,<br>
+                И стану вспоминать я,<br>
+                О чем мой вздох пролетит,<br>
+                Кого мой вздох встревожит?
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            if (window.parent && window.parent.frames['right']) {
+                const rightFrame = window.parent.frames['right'];
+                rightFrame.document.body.innerHTML = `
+                    <div style="text-align: center; padding: 20px;">
+                        <img src="images\polonsky.jpg" alt="Яков Полонский" style="max-width: 100%; max-height: 400px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+                        <p style="margin-top: 10px; font-style: italic; color: #666;">Яков Петрович Полонский</p>
+                    </div>
+                `;
+            }
+        };
+    </script>
+</body>
+</html>
